@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>B.A. Event — организация и координация мероприятий</title>
+  <meta name="description" content="B.A. Event — организация и координация мероприятий под ключ. Системно, премиально, спокойно: сценарии, сметы, подрядчики, тайминг и контроль в день." />
+  <meta name="theme-color" content="#0b0f14" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background slideshow -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg__layer bg__layer--a"></div>
+    <div class="bg__layer bg__layer--b"></div>
+    <div class="bg__overlay"></div>
+    <div class="bg__grain"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <div class="brand">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <span class="brand__name">B.A. Event</span>
+      </div>
+      <nav class="topbar__nav">
+        <a href="#system">Система</a>
+        <a href="#cases">Кейсы</a>
+        <a href="#process">Процесс</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="btn btn--ghost topbar__cta" href="#contacts">Запросить дату</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <div class="pill">Event Platform</div>
+          <h1>Организация и координация мероприятий <span class="muted">под ключ</span></h1>
+          <p class="lead">
+            Премиально. Системно. Спокойно.
+            Сценарии, сметы, подрядчики, тайминг и контроль — чтобы вы наслаждались днём, а не тушили пожары.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn" href="#contacts">Запросить дату</a>
+
+            <!-- TODO: замените на свои ссылки -->
+            <a class="btn btn--ghost" href="https://t.me/akimdos" target="_blank" rel="noreferrer">Telegram</a>
+            <a class="btn btn--ghost" href="tel:+79964278841">Позвонить</a>
+
+          </div>
+
+          <p class="hint">Наведите/нажмите на бейдж — он перевернётся и покажет прайс.</p>
+        </div>
+
+        <!-- BADGE -->
+        <div class="badge-wrap">
+          <div class="lanyard" aria-hidden="true">
+            <div class="lanyard__strap"></div>
+            <div class="lanyard__clip"></div>
+          </div>
+
+          <button class="badge" id="badge" type="button" aria-label="Перевернуть бейдж (прайс)">
+            <div class="badge__inner">
+              <!-- FRONT -->
+              <div class="badge__side badge__front">
+                <div class="badge__header">
+                  <div class="badge__logo">
+                    <span class="badge__logoMark" aria-hidden="true"></span>
+                    <div>
+                      <div class="badge__team">B.A. Event</div>
+                      <div class="badge__role">Организация и координация</div>
+                    </div>
+                  </div>
+                  <div class="badge__tag">Weddings • Corporate • Private</div>
+                </div>
+
+                <div class="badge__body">
+                  <ul class="badge__bullets">
+                    <li>Сценарии / сметы / стандарты</li>
+                    <li>Тайминг и контроль в день</li>
+                    <li>Подрядчики и логистика</li>
+                  </ul>
+
+                  <div class="badge__micro">
+                    <span class="kbd">tap</span> <span class="kbd">hover</span>
+                    <span class="badge__microText">прайс на обороте</span>
+                  </div>
+                </div>
+
+                <div class="badge__footer">
+                  <div class="badge__line"></div>
+                  <div class="badge__small">Связаться: Telegram / звонок</div>
+
+                </div>
+              </div>
+
+              <!-- BACK -->
+              <div class="badge__side badge__back">
+                <div class="badge__header">
+                  <div class="badge__team">Прайс</div>
+                  <div class="badge__tag">нажмите ещё раз, чтобы вернуться</div>
+                </div>
+
+                <div class="badge__packages">
+                 <div class="pkg">
+                  <div class="pkg__top">
+                    <div class="pkg__name">Координация</div>
+                    <div class="pkg__price">35 000 ₽</div>
+                  </div>
+                  <ul class="pkg__list">
+                    <li>тайминг и контроль в день</li>
+                    <li>координация подрядчиков и площадки</li>
+                    <li>точки контроля + форс-мажоры</li>
+                    <li>финальная проверка всех деталей</li>
+                  </ul>
+                 </div>
+
+                 <div class="pkg">
+                  <div class="pkg__top">
+                    <div class="pkg__name">Организация мероприятия</div>
+                    <div class="pkg__price">10% от сметы</div>
+                  </div>
+                  <ul class="pkg__list">
+                    <li>концепция, план подготовки, чек-листы</li>
+                    <li>подбор и управление подрядчиками</li>
+                    <li>смета, оптимизация, контроль оплат</li>
+                    <li>тайминг + координация в день</li>
+                  </ul>
+                 </div>
+                </div>
+
+
+                <div class="badge__footer row">
+                  <a class="btn btn--mini" href="#contacts">Запросить дату</a>
+                  <a class="btn btn--mini btn--ghost" href="#cases">Смотреть кейсы</a>
+                </div>
+              </div>
+            </div>
+          </button>
+        </div>
+      </div>
+
+      <div class="hero__scroll">
+        <a href="#system" aria-label="Прокрутить вниз">
+          <span class="hero__scrollIcon" aria-hidden="true"></span>
+          <span class="hero__scrollText">вниз</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- SYSTEM -->
+    <section class="section" id="system">
+      <div class="container">
+        <h2>Система, которая делает день предсказуемым</h2>
+        <p class="sub">Мы не “тушим пожары”. Мы строим процесс так, чтобы хаосу было негде появиться.</p>
+
+        <div class="grid4">
+          <div class="card"><div class="card__title">Сценарий</div><div class="card__text">Логика дня и контроль смыслов: кто, когда, зачем.</div></div>
+          <div class="card"><div class="card__title">Тайминг</div><div class="card__text">День по минутам. Буферы. Переезды. Точки контроля.</div></div>
+          <div class="card"><div class="card__title">Смета</div><div class="card__text">Прозрачные деньги: план, приоритеты, варианты.</div></div>
+          <div class="card"><div class="card__title">Подрядчики</div><div class="card__text">Собранная команда: коммуникация, договорённости, качество.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASES -->
+    <section class="section section--tight" id="cases">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Кейсы</h2>
+            <p class="sub">Поменяйте фото и подписи на ваши проекты — сетка уже готова.</p>
+          </div>
+          <a class="btn btn--ghost" href="#contacts">Хочу так же</a>
+        </div>
+
+        <div class="cases">
+          <article class="case" data-img="assets/case-01.jpg">
+            <div class="case__meta">
+              <div class="case__title">Свадебный банкет</div>
+              <div class="case__desc">50 гостей • 11:00–01:00 • координация + контроль подрядчиков</div>
+            </div>
+          </article>
+          <article class="case" data-img="assets/case-02.jpg">
+            <div class="case__meta">
+              <div class="case__title">Корпоратив</div>
+              <div class="case__desc">120 гостей • сцена/звук/тайминг • организация под ключ</div>
+            </div>
+          </article>
+          <article class="case" data-img="assets/case-03.jpg">
+            <div class="case__meta">
+              <div class="case__title">Private Event</div>
+              <div class="case__desc">день рождения • декор/кейтеринг • полная координация</div>
+            </div>
+          </article>
+          <article class="case" data-img="assets/case-04.jpg">
+            <div class="case__meta">
+              <div class="case__title">Свадьба</div>
+              <div class="case__desc">церемония + банкет • команда 12 подрядчиков</div>
+            </div>
+          </article>
+          <article class="case" data-img="assets/case-05.jpg">
+            <div class="case__meta">
+              <div class="case__title">Бренд-ивент</div>
+              <div class="case__desc">презентация продукта • концепция + реализация</div>
+            </div>
+          </article>
+          <article class="case" data-img="assets/case-06.jpg">
+            <div class="case__meta">
+              <div class="case__title">Камерный ужин</div>
+              <div class="case__desc">20 гостей • атмосфера/свет • сценарий и тайминг</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section" id="process">
+      <div class="container">
+        <h2>Как мы работаем</h2>
+        <div class="steps">
+          <div class="step"><div class="step__n">01</div><div class="step__t">Бриф</div><div class="step__d">Цели, формат, бюджет, сроки, “что важно именно вам”.</div></div>
+          <div class="step"><div class="step__n">02</div><div class="step__t">Концепция и смета</div><div class="step__d">План, варианты, приоритеты, прозрачная финансовая структура.</div></div>
+          <div class="step"><div class="step__n">03</div><div class="step__t">Команда и логистика</div><div class="step__d">Подбор подрядчиков, договорённости, сценарий, тайминг.</div></div>
+          <div class="step"><div class="step__n">04</div><div class="step__t">День мероприятия</div><div class="step__d">Контроль, координация, коммуникации, спокойствие для вас.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section class="section section--footer" id="contacts">
+      <div class="container">
+        <div class="contact">
+          <div class="contact__left">
+            <h2>Запросить дату</h2>
+            <p class="sub">Напишите нам в мессенджер или оставьте заявку — ответим с вариантами и следующим шагом.</p>
+
+            <div class="contact__buttons">
+              <!-- TODO: замените на свои -->
+              <a class="btn" href="https://t.me/akimdos" target="_blank" rel="noreferrer">Telegram</a>
+              <a class="btn btn--ghost" href="tel:+79964278841">+7 (996) 427-88-41</a>
+              <a class="btn btn--ghost" href="mailto:akimbezverkhiy@gmail.com">akimbezverkhiy@gmail.com</a>
+
+>
+            </div>
+
+            <div class="fine">
+              <div class="fine__title">Подсказка</div>
+              <div class="fine__text">Цены/ссылки меняются в <span class="mono">index.html</span>. Фото — в <span class="mono">assets</span>.</div>
+            </div>
+          </div>
+
+          <form class="form" onsubmit="return window.BAEvent.handleSubmit(event)">
+            <label class="field"><span>Имя</span><input required name="name" autocomplete="name" placeholder="Как к вам обращаться?" /></label>
+            <label class="field"><span>Дата</span><input name="date" type="date" /></label>
+            <label class="field"><span>Формат</span><input name="type" placeholder="Свадьба / корпоратив / день рождения…" /></label>
+            <label class="field"><span>Контакт (Telegram/WhatsApp/телефон)</span><input required name="contact" placeholder="@username или +7…" /></label>
+            <label class="field"><span>Комментарий</span><textarea name="msg" rows="4" placeholder="Коротко: город, количество гостей, пожелания"></textarea></label>
+
+            <button class="btn form__submit" type="submit">Отправить</button>
+            <p class="form__note">Форма без сервера: копирует текст и открывает Telegram/почту. Сервер подключим позже при желании.</p>
+          </form>
+        </div>
+
+        <footer class="footer">
+          <div>© <span id="year"></span> B.A. Event</div>
+          <div class="footer__right"><a href="#top">Наверх</a></div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
